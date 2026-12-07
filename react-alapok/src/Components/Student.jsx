@@ -1,9 +1,10 @@
-export default function Student({ name, className, profession }) {
+export default function Student({ name, present }) {
+
+    const presentStatus = present ? "✅" : "❌"
+
     return (
-        <div className="profile-card">
-            <h2 className="profile-name">{name}</h2>
-            <h3 className="profile-class">{className}</h3>
-            <p className="profile-profession">{profession}</p>
+        <div>
+            <h2 className="profile-name">{presentStatus} {name}</h2>
         </div >
     );
 }
