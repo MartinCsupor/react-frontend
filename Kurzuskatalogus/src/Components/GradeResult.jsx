@@ -1,4 +1,4 @@
-export default function StudentGrade({ score }) {
+export default function GradeResult({ score }) {
 
     const grade = score >= 90 ? 5 : score >= 80 ? 4 : score >= 65 ? 3 : score >= 50 ? 2 : 1;
 

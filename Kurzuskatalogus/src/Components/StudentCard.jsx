@@ -1,4 +1,4 @@
-import StudentGrade from "./StudentGrade";
+import GradeResult from "./GradeResult";
 
 export default function StudentCard({ name, className, language, projectFinished, github, score }) {
     return (
@@ -9,7 +9,7 @@ export default function StudentCard({ name, className, language, projectFinished
             <p>{projectFinished ? "✅ Projekt kész" : "⌛ Projekt folyamatban"}</p>
             {github && <p>Github: {name}</p>}
             {!github && <p>Nincs Github profil</p>}
-            <StudentGrade score={score} />
+            <GradeResult score={score} />
         </div>
     )
 }
