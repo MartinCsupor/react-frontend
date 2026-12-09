@@ -1,5 +1,5 @@
 export default function Header() {
     return (
-        <h1>Tanulói kurzukatalógus</h1>
+        <h1 className="text-5xl font-bold text-center">Tanulói kurzukatalógus</h1>
     )
 }
