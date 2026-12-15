@@ -10,8 +10,8 @@ export default function StudentCard({ name, className, age, image, github, skill
             <p>{age}</p>
             {github !== "" ? <a href={`https://github.com/${github}`}>{github}</a> : <p>Nincs GitHub-profil</p>}
             {skills.length >= 3 && <p>Kiemelet tanuló</p>}
-            <div>{skills.map(skill =>
-                <SkillBadge skill={skill} />
+            <div>{skills.map((id, skill) =>
+                <SkillBadge key={id} skill={skill} />
             )}</div>
             <p>Ismeret technológiák száma: {skills.length}</p>
         </div>

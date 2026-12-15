@@ -7,6 +7,7 @@ export default function ProjectList() {
         <ul>
             {projects.map(project =>
                 <ProjectCard
+                    key={project.id}
                     title={project.title}
                     technology={project.technology}
                     studentId={project.studentId}
