@@ -16,7 +16,6 @@ export const students = [
         age: 18,
         image: "/images/student2.png",
         github: "nagyanna",
-
         skills: ["HTML", "CSS", "React"],
         active: true,
     },

@@ -4,7 +4,7 @@ export default function ProjectCard({ title, technology, studentId, completed })
             <h2>{title}</h2>
             <p>{technology}</p>
             <p>{studentId}</p>
-            <p>{completed}</p>
+            {completed ? <p>Befejezett projekt</p> : <p>Fejlesztés alatt</p>}
         </div>
     )
 }
