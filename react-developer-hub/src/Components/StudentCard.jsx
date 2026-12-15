@@ -1,5 +1,17 @@
-export default function StudentCard() {
+import SkillBadge from "./SkillBadge"
+
+export default function StudentCard({ name, className, age, image, github, skills, active }) {
     return (
-        <div></div>
+        <div>
+            {active ? <p>Elérhető</p> : <p>Nem elérhető</p>}
+            <img src={image} alt={name} />
+            <h2>{name.toUpperCase()}</h2>
+            <p>{className}</p>
+            <p>{age}</p>
+            <a>{github}</a>
+            <p>{skills}</p>
+            <p>Ismeret technológiák száma: {skills.length}</p>
+            <SkillBadge />
+        </div>
     )
 }
