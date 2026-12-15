@@ -1,5 +1,7 @@
-export default function SkillBadge() {
+export default function SkillBadge({ skill }) {
     return (
-        <div></div>
+        <div>
+            <p>{skill}</p>
+        </div>
     )
 }

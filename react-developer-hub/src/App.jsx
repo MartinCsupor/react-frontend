@@ -2,7 +2,6 @@ import './App.css'
 import Header from './Components/Header'
 import StudentList from './Components/StudentList'
 import ProjectList from './Components/ProjectList'
-import ProjectCard from './Components/ProjectCard'
 
 function App() {
 
@@ -12,9 +11,7 @@ function App() {
 
             <StudentList />
 
-            <ProjectList>
-                <ProjectCard />
-            </ProjectList>
+            <ProjectList />
 
         </main>
     )

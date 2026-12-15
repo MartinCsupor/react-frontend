@@ -9,9 +9,10 @@ export default function StudentCard({ name, className, age, image, github, skill
             <p>{className}</p>
             <p>{age}</p>
             <a>{github}</a>
-            <p>{skills}</p>
+            <div>{skills.map(skill =>
+                <SkillBadge skill={skill} />
+            )}</div>
             <p>Ismeret technológiák száma: {skills.length}</p>
-            <SkillBadge />
         </div>
     )
 }

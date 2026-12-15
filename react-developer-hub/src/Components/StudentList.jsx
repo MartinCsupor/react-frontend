@@ -6,7 +6,7 @@ export default function StudentList() {
         <ul>
             {students.map(s =>
                 <StudentCard
-                    key={s.name}
+                    key={s.id}
                     name={s.name}
                     className={s.className}
                     age={s.age}
