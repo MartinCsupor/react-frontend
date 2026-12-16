@@ -1,4 +1,3 @@
-import './App.css'
 import Header from './Components/Header'
 import StudentList from './Components/StudentList'
 import ProjectList from './Components/ProjectList'
@@ -8,15 +7,21 @@ import Footer from './Components/Footer'
 function App() {
 
     return (
-        <main>
+        <main className='min-h-screen flex flex-col'>
 
             <Header />
 
-            <StudentList />
+            <section>
+                <StudentList />
+            </section>
 
-            <ProjectList />
+            <section>
+                <ProjectList />
+            </section>
 
-            <Statistics />
+            <section>
+                <Statistics />
+            </section>
 
             <Footer />
 

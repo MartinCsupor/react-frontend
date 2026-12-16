@@ -4,7 +4,7 @@ import ProjectCard from './ProjectCard'
 
 export default function ProjectList() {
     return (
-        <ul>
+        <ul className="flex flex-wrap justify-center gap-5 p-5">
             {projects.map(project =>
                 <ProjectCard
                     key={project.id}

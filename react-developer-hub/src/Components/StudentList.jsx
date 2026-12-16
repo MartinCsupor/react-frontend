@@ -3,7 +3,7 @@ import StudentCard from './StudentCard'
 
 export default function StudentList() {
     return (
-        <ul>
+        <ul className="flex flex-wrap justify-center gap-5 p-5">
             {students.map(s =>
                 <StudentCard
                     key={s.id}
